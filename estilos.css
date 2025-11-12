@@ -1,0 +1,49 @@
+body {
+  background: #eef3f8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.tarjeta {
+  background: white;
+  padding: 25px 40px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  width: 340px;
+  text-align: center;
+}
+h1 {
+  color: #000000;
+  margin-bottom: 15px;
+}
+form {
+  margin-bottom: 15px;
+  text-align: left;
+}
+input[type="number"] {
+  width: 100%;
+  padding: 6px;
+  margin: 5px 0 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+label {
+  display: block;
+  margin: 4px 0;
+}
+input[type="submit"] {
+  margin-top: 10px;
+  background-color: #878787;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 100%;
+}
+.resultado {
+  margin-top: 15px;
+  font-size: 18px;
+  padding: 10px;
+}
