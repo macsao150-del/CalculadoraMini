@@ -17,33 +17,14 @@ h1 {
   color: #000000;
   margin-bottom: 15px;
 }
-form {
-  margin-bottom: 15px;
-  text-align: left;
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0.5rem;
 }
-input[type="number"] {
-  width: 100%;
-  padding: 6px;
-  margin: 5px 0 10px;
-  border: 1px solid #ccc;
-  border-radius: 8px;
-}
-label {
-  display: block;
-  margin: 4px 0;
-}
-input[type="submit"] {
-  margin-top: 10px;
-  background-color: #878787;
-  color: white;
-  border: none;
-  padding: 10px;
-  border-radius: 8px;
-  cursor: pointer;
-  width: 100%;
-}
-.resultado {
-  margin-top: 15px;
-  font-size: 18px;
-  padding: 10px;
+li {
+  text-decoration: none;
+  margin: 6px 0;
+  font-size: 16px;
+  color: #333;
 }
